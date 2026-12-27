@@ -1,0 +1,13 @@
+# Binaries
+/chaincheck
+/chaincheck.exe
+/dist/
+*.test
+*.out
+
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
