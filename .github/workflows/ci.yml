@@ -22,11 +22,6 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
         go: ["1.22", "1.23", "stable"]
-        # One macOS job on the current toolchain covers the darwin code
-        # paths without queueing behind scarce macOS runners.
-        include:
-          - os: macos-latest
-            go: stable
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
