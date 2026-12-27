@@ -23,7 +23,8 @@ golangci-lint run
 ```
 
 CI runs the tests on Linux and Windows with Go 1.22, 1.23 and the latest
-stable release, plus macOS on stable.
+stable release. macOS binaries are cross-compiled; there is no macOS test
+job because hosted macOS runners are scarce and kept CI waiting for hours.
 
 ## Pull requests
 
